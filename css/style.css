@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0%;
+    cursor: pointer;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.left-nav {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-nav li {
+    list-style: none;
+    padding: 7px 20px;
+}
+
+.left-nav li a {
+    text-decoration: none;
+    color: beige;
+    font-size: 15px;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.left-nav li a:hover {
+    color: gray;
+}
+
+.logo img {
+    width: 50px;
+    margin-right: 25px;
+    margin-top: 15px;
+}
+
+.right-nav {
+    width: 30%;
+    text-align: right;
+}
+
+#search {
+    padding: 2px;
+    margin: 20px 0px 20px 10px;
+    border: 2px solid rgb(255, 255, 255);
+    background: none;
+    color: white;
+    border-radius: 10px;
+}
+
+.btn {
+    padding: 2px;
+    margin-right: 6px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    background: none;
+    color: rgb(255, 255, 255);
+    padding: 3px 8px;
+    cursor: pointer;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.btn-sm {
+    margin-right: 15px;
+    padding: 2px 5px;
+}
+
+.section1 {
+    height: 100vh;
+}
+
+.main-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    max-width: 50%;
+    margin: auto;
+    height: 65%;
+}
+
+.right {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.big {
+    font-size: 35px;
+    font-weight: bold;
+    padding: 5px 0px;
+
+}
+
+.small {
+    font-size: 15px;
+    margin-bottom: 20px;
+
+
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section2 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 80%;
+    margin: auto;
+}
+
+.down {
+    flex-direction: row-reverse;
+}
+
+.paras {
+    padding: 0px 60px;
+}
+
+.thumbnail img {
+    width: 250px;
+    border: 1px solid black;
+    border-radius: 25px;
+}
+
+.contact {
+    background-color: #f3f1ee;
+    height: 550px;
+}
+
+.center {
+    text-align: center;
+    font-size: 2rem;
+    padding: 25px 0px;
+}
+
+.form {
+    display: block;
+    max-width: 30%;
+    margin: auto;
+}
+
+.form-input {
+    width: 100%;
+    margin: 10px 0px;
+    padding: 3px;
+    border: 2px solid grey;
+    border-radius: 5px;
+}
+
+.dark {
+    padding: 2px 5px;
+    border: 2px solid gray;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.text {
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Ubuntu';
+    color: white;
+}
+
+.burger {
+    display: none;
+    position: absolute;
+    cursor: pointer;
+    right: 3%;
+    top: 15px;
+}
+
+.line {
+    width: 25px;
+    background-color: white;
+    height: 4px;
+    margin: 5px 3px;
+}

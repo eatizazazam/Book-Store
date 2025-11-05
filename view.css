@@ -1,0 +1,54 @@
+
+.main {
+    height: 100vh;
+}
+
+.button {
+    border:none;
+    padding: 5px 5px;
+    width:100px;
+    background-color:#4CAF50;
+    color:white;
+    text-align: center;
+    margin: 4px 2px;
+    cursor: pointer;
+    
+}
+
+
+h1 {
+    text-align: center;
+}
+
+.book-box {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+    width: 20%;
+    border: 1px solid #4CAF50; 
+    padding: 10px; 
+}
+
+.book-image {
+    height: 100px;
+}
+
+.book-details {
+    margin-top: 10px;
+}
+.navbar{
+    background-color:#4CAF50;
+    height:50px;
+    text-align:center;
+    display: flex;
+    position:sticky;
+}
+.navbar ul li{
+list-style: none;
+}
+
+
+a{
+    text-decoration:none;
+    color:white;
+}

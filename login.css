@@ -1,0 +1,42 @@
+input {
+   width:100%;
+    padding: 2px;
+    margin-bottom:15px;
+    background: none;
+    color: white;
+    border:none;
+    outline:none;
+    border-bottom:2px solid grey;
+   
+}
+.regis{
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       height:100vh;
+}
+.background {
+       background: rgba(0, 0, 0, 0.7) url("library.jpg");
+       background-size: cover;
+       background-blend-mode: darken;
+       }
+       .btn{
+          border:2px solid grey;
+          background: none;
+          width:100%;
+          color: rgb(255, 255, 255);
+          padding: 3px 8px;
+          cursor: pointer;
+          font-family: 'Ubuntu', sans-serif;
+          font-size:15px;
+       }
+       
+ ::placeholder{
+    color:white;
+ }
+ h1{
+    text-align:center; 
+    color:white;
+    margin-bottom:50px;
+ }
+ 

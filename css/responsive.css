@@ -1,0 +1,65 @@
+@media only screen and (max-width: 1140px) {
+    .navbar {
+        flex-direction: column;
+        transition: all 0.5s ease-out;
+        height: 350px;
+    }
+
+    .left-nav {
+        flex-direction: column;
+    }
+
+    .logo img {
+        margin-right: 5px;
+        margin-top: 10px;
+    }
+
+    .main-box {
+        max-width: 100%;
+    }
+
+    .right-nav {
+        text-align: center;
+        margin-bottom: 8px;
+    }
+
+    .btn-sm {
+        margin-right: 0px;
+    }
+
+    #search {
+        width: 100%;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .h-nav {
+        height: 70px;
+    }
+    .paras {
+        padding: 0px;
+    }
+    .v-class {
+        visibility: hidden;
+    }
+    .section2 {
+        height: 100%;
+        margin-top: 15px;
+        flex-direction: column-reverse;
+    }
+    .small{
+        text-align: center;
+    }
+    .big{
+        text-align: center;
+    }
+    .buttons{
+        text-align: center;
+    }
+    .form {
+        max-width: 250px;
+        margin: auto;
+    }
+}
